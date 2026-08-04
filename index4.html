@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="initializeGallery()">
+
+    <header>
+        <h1>Accessible Photo Gallery</h1>
+        <h2>Explore Stunning Landscape Photography</h2>
+    </header>
+
+    <main>
+        <!-- Main display area for hovered/focused image details -->
+        <div id="image">
+            Hover or tab to an image below to display here.
+        </div>
+
+        <!-- Thumbnail gallery containing 6 images -->
+        <div class="gallery">
+            <img class="preview" src="https://picsum.photos/id/1015/600/400"
+                alt="A serene river flowing through green mountains under a bright sky" onmouseover="upDate(this)"
+                onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+            <img class="preview" src="https://picsum.photos/id/1018/600/400"
+                alt="Dense green forest with sunlight filtering through tree branches" onmouseover="upDate(this)"
+                onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+            <img class="preview" src="https://picsum.photos/id/1039/600/400"
+                alt="A powerful waterfall cascading down a narrow rocky cliff" onmouseover="upDate(this)"
+                onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+            <img class="preview" src="https://picsum.photos/id/1025/600/400"
+                alt="A cute dog resting peacefully on a lush green lawn" onmouseover="upDate(this)"
+                onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+            <img class="preview" src="https://picsum.photos/id/1043/600/400"
+                alt="Gentle ocean waves rolling onto a golden sandy beach" onmouseover="upDate(this)"
+                onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+            <img class="preview" src="https://picsum.photos/id/1050/600/400"
+                alt="A cozy wooden cabin tucked deep inside a coniferous pine forest" onmouseover="upDate(this)"
+                onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        </div>
+    </main>
+
+    <footer>
+        <p> 2026 Interactive Gallery Project. All rights reserved.</p>
+    </footer>
+
+    <script src="total1.js"></script>
+</body>
+
+</html>
